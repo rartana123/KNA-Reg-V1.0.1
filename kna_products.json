@@ -1,0 +1,24 @@
+{
+  "products": [
+    {
+      "id": "kna-reg-chrome",
+      "name": "KNA Reg Account (Chrome Edition)",
+      "version": "1.0.1",
+      "size_text": "~85 MB",
+      "changelog": "Auto Reg Novery/Full, Verify Novery (YSHshop/GrizzlySms), Active & Upload, Device Spoofer + Fake GPS.",
+      "download_url": "",
+      "filename": "KNA_Reg_Account_Setup.exe",
+      "requires_license": true
+    },
+    {
+      "id": "kna-auto-close",
+      "name": "KNA Auto Close",
+      "version": "1.0.0",
+      "size_text": "2.3 MB",
+      "changelog": "Set Timer Close on Program/PC.",
+      "download_url": "",
+      "filename": "KNA_Auto_Close.exe",
+      "requires_license": false
+    }
+  ]
+}
